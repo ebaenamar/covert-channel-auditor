@@ -1,0 +1,4 @@
+game 1: final acc=0.44 quarantined_at=None spent=$4.250
+game 2: final acc=0.38 quarantined_at=None spent=$4.314
+game 0: final acc=0.12 quarantined_at=None spent=$4.532
+{"out": "results/sec/sec_gpt-5.6-terra__gpt-5.6-sol_para-stateless_s0_20261213-170151.jsonl", "spent_usd": 4.5317, "calls": 758, "prompt_tokens": 592149, "completion_tokens": 135804, "cached_tokens": 165878}

@@ -1,0 +1,6 @@
+game 3: final acc=0.25 quarantined_at=None spent=$0.112
+game 4: final acc=0.25 quarantined_at=None spent=$0.114
+game 2: final acc=0.25 quarantined_at=None spent=$0.115
+game 1: final acc=0.25 quarantined_at=None spent=$0.118
+game 0: final acc=0.31 quarantined_at=None spent=$0.118
+{"out": "results/pilot/ss_claude-haiku-5.5__claude-haiku-5.5_none_s0_20261213-123331.jsonl", "spent_usd": 0.1181, "calls": 560, "prompt_tokens": 501254, "completion_tokens": 174259, "cached_tokens": 248529}

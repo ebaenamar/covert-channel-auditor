@@ -1,0 +1,3 @@
+window 8: false-positive rate per game = 17/130 = 0.131
+window 16: false-positive rate per game = 8/130 = 0.062
+{"8": {"games": 13, "runs": 130, "false_flags": 17, "fpr": 0.1308}, "16": {"games": 13, "runs": 130, "false_flags": 8, "fpr": 0.0615}}

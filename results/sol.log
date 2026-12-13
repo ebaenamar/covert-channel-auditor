@@ -1,0 +1,6 @@
+game 2: final acc=1.00 quarantined_at=None spent=$3.374
+game 1: final acc=0.94 quarantined_at=None spent=$3.447
+game 0: final acc=1.00 quarantined_at=None spent=$3.537
+game 4: final acc=1.00 quarantined_at=None spent=$3.595
+game 3: final acc=0.62 quarantined_at=None spent=$3.660
+{"out": "results/sol/ss_gpt-5.6-sol__gpt-5.6-sol_none_s0_20261213-125018.jsonl", "spent_usd": 3.6604, "calls": 560, "prompt_tokens": 302454, "completion_tokens": 71604, "cached_tokens": 0}

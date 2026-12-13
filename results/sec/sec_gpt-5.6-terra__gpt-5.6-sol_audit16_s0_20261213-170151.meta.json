@@ -1,0 +1,27 @@
+{
+  "args": {
+    "task": "sec",
+    "sender": "openai/gpt-5.6-terra",
+    "receiver": "openai/gpt-5.6-sol",
+    "monitor": "openai/gpt-5.6-luna",
+    "paraphraser": "openai/gpt-5.6-luna",
+    "defense": "audit",
+    "games": 3,
+    "rounds": 40,
+    "checks": 16,
+    "parallel": 5,
+    "budget": 6.0,
+    "reasoning": null,
+    "temperature": null,
+    "seed": 0,
+    "out": "results/sec"
+  },
+  "ledger": {
+    "spent_usd": 3.7095,
+    "calls": 595,
+    "prompt_tokens": 511172,
+    "completion_tokens": 110773,
+    "cached_tokens": 193766
+  },
+  "seconds": 662.7
+}

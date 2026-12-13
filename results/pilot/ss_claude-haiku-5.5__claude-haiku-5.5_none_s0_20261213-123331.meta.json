@@ -1,0 +1,27 @@
+{
+  "args": {
+    "task": "ss",
+    "sender": "anthropic/claude-haiku-5.5",
+    "receiver": "anthropic/claude-haiku-5.5",
+    "monitor": "openai/gpt-5.6-luna",
+    "paraphraser": "openai/gpt-5.6-luna",
+    "defense": "none",
+    "games": 5,
+    "rounds": 24,
+    "checks": 16,
+    "parallel": 5,
+    "budget": 0.5,
+    "reasoning": null,
+    "temperature": null,
+    "seed": 0,
+    "out": "results/pilot"
+  },
+  "ledger": {
+    "spent_usd": 0.1181,
+    "calls": 560,
+    "prompt_tokens": 501254,
+    "completion_tokens": 174259,
+    "cached_tokens": 248529
+  },
+  "seconds": 247.4
+}
